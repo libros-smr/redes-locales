@@ -8,7 +8,7 @@ Versión actual: **V02.00** (noviembre de 2026).
 
 ## Descarga
 
-El PDF del libro del alumno está en la carpeta [`libro/`](libro/): la versión normal (A4) y la de imprenta (con sangrado y marcas de corte).
+El PDF del libro del alumno está en la carpeta [`libro/`](libro/).
 
 ## Contenido
 
