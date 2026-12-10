@@ -4,7 +4,7 @@ Libro de texto del módulo profesional **Redes locales (0225)** del ciclo de gra
 
 Autor: Juan Carlos Gómez Colilla · Contacto: juancarlos.gomezcolilla@proton.me
 
-Versión actual: **V02.00** (noviembre de 2026).
+Versión actual: **V03.00** (diciembre de 2026).
 
 ## Descarga
 
@@ -20,7 +20,7 @@ El PDF del libro del alumno está en la carpeta [`libro/`](libro/).
 
 ## Cómo citarlo
 
-Gómez Colilla, J. C. (2026). *Redes locales. Libro del alumno* (V02.00). https://github.com/libros-smr/redes-locales
+Gómez Colilla, J. C. (2026). *Redes locales. Libro del alumno* (V03.00). https://github.com/libros-smr/redes-locales
 
 ## Material para el profesorado
 
